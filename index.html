@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIG Sekolah Pekanbaru · Survei Aksesibilitas 2026</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%236366f1'/%3E%3Cpath d='M24 8c-6 0-11 4.700-11 10.500 0 7.500 11 19 11 19s11-11.500 11-19C35 12.700 30 8 24 8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html"><span data-logo></span><span><b>SIG Sekolah Pekanbaru</b><small>Survei Aksesibilitas 2026</small></span></a>
+  <nav class="links"><a class="on" href="index.html"><i data-i="home"></i><span>Beranda</span></a><a href="peta.html"><i data-i="map"></i><span>Peta</span></a><a href="dashboard.html"><i data-i="chart"></i><span>Dashboard</span></a></nav>
+  <button class="ibtn" id="tema" title="Ganti tema"></button>
+</header>
+
+<section class="hero"><div class="in">
+  <div>
+    <span class="eyebrow"><i data-i="zap" data-s="14"></i>WebGIS · OpenLayers · SQLite</span>
+    <h1>Seberapa mudah siswa <span>menjangkau sekolahnya?</span></h1>
+    <p class="lead">Survei lapangan terhadap 30 SMA, SMK, dan MAN di Pekanbaru: kondisi jalan, ketersediaan trotoar, jarak, dan waktu tempuh, dianalisis menjadi skor aksesibilitas yang bisa dijelajahi di peta interaktif.</p>
+    <div class="cta"><a class="btn pri" href="peta.html"><i data-i="map" data-s="17"></i>Jelajahi peta</a><a class="btn" href="dashboard.html"><i data-i="chart" data-s="17"></i>Lihat dashboard</a></div>
+    <div class="mini" id="stat"><div><b data-n="30">0</b><small>Sekolah disurvei</small></div><div><b data-n="9">0</b><small>Kecamatan</small></div><div><b data-n="3">0</b><small>Jenis sekolah</small></div><div><b data-n="4">0</b><small>Layer data</small></div></div>
+  </div>
+  <div class="vis" aria-hidden="true">
+    <svg class="bg" viewBox="0 0 400 410" preserveAspectRatio="xMidYMid slice"><defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="currentColor" stroke-opacity=".07"/></pattern></defs>
+      <rect width="400" height="410" fill="url(#g)" color="#6366f1"/>
+      <path d="M-10 300C60 250 120 290 190 230S320 120 420 150" fill="none" stroke="#94a3b8" stroke-opacity=".45" stroke-width="18" stroke-linecap="round"/>
+      <path d="M90 -10C100 80 160 120 150 220S210 380 250 430" fill="none" stroke="#94a3b8" stroke-opacity=".35" stroke-width="12" stroke-linecap="round"/>
+      <path d="M-10 90C80 110 160 60 260 90S380 70 420 40" fill="none" stroke="#94a3b8" stroke-opacity=".3" stroke-width="10" stroke-linecap="round"/>
+      <path d="M120 250 180 230 215 175 250 150" fill="none" stroke="#6366f1" stroke-width="5" stroke-linecap="round" class="dash-line"/>
+      <path d="M150 220 150 120 105 55" fill="none" stroke="#16a34a" stroke-width="5" stroke-linecap="round" class="dash-line"/>
+      <ellipse cx="260" cy="170" rx="95" ry="70" fill="#06b6d4" fill-opacity=".14" stroke="#06b6d4" stroke-dasharray="6 6"/>
+      <ellipse cx="130" cy="260" rx="70" ry="55" fill="#f59e0b" fill-opacity=".16" stroke="#f59e0b" stroke-dasharray="6 6"/></svg>
+    <div id="vp"></div>
+    <div class="vcard" style="left:6%;top:7%"><span class="ic" style="background:#16a34a">⬤</span><span>Kondisi jalan<small>13 sekolah Baik</small></span></div>
+    <div class="vcard" style="right:5%;bottom:9%;animation-delay:-2s"><span class="ic" style="background:#6366f1">★</span><span>Skor rata-rata<small id="vk">60,3 · Sedang</small></span></div>
+  </div>
+</div></section>
+
+<section class="s"><div class="sh rv"><span class="eyebrow">Fitur</span><h2>Dirancang untuk membaca data spasial dengan jelas</h2><p>Dari filter sederhana sampai analisis jangkauan berbasis jaringan jalan.</p></div>
+  <div class="fg">
+    <div class="fc rv"><div class="ic" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)"><i data-i="map" data-s="24"></i></div><h3>Peta interaktif ala Google Maps</h3><p>Menu di kiri, informasi lengkap di kanan. Pilih peta dasar OSM, terang, gelap, atau citra satelit.</p></div>
+    <div class="fc rv"><div class="ic" style="background:linear-gradient(135deg,#16a34a,#22c55e)"><i data-i="filter" data-s="24"></i></div><h3>Filter baik vs buruk</h3><p>Centang indikator baik atau buruk dan lihat jumlah sekolahnya seketika, lengkap dengan ringkasan otomatis.</p></div>
+    <div class="fc rv"><div class="ic" style="background:linear-gradient(135deg,#06b6d4,#0ea5e9)"><i data-i="road" data-s="24"></i></div><h3>Jalur mengikuti jalan</h3><p>Polyline dirutekan lewat jaringan jalan OpenStreetMap, bukan garis lurus yang memotong bangunan.</p></div>
+    <div class="fc rv"><div class="ic" style="background:linear-gradient(135deg,#f59e0b,#f97316)"><i data-i="target" data-s="24"></i></div><h3>Polygon sesuai peta</h3><p>Batas kecamatan asli dan zona jangkauan 10 menit berkendara (isochrone), bukan sekadar buffer lingkaran.</p></div>
+    <div class="fc rv"><div class="ic" style="background:linear-gradient(135deg,#ec4899,#f43f5e)"><i data-i="camera" data-s="24"></i></div><h3>Foto &amp; citra satelit</h3><p>Setiap sekolah punya galeri foto, citra satelit lokasi, dan indikator yang mudah dipahami.</p></div>
+    <div class="fc rv"><div class="ic" style="background:linear-gradient(135deg,#8b5cf6,#6366f1)"><i data-i="chart" data-s="24"></i></div><h3>Dashboard analitik</h3><p>Grafik interaktif, heatmap, tabel yang bisa diurutkan, dan simulasi bobot skor secara langsung.</p></div>
+  </div></section>
+
+<section class="s" style="padding-top:1rem"><div class="sh rv"><span class="eyebrow">Alur analisis</span><h2>Dari survei lapangan menjadi keputusan</h2></div>
+  <div class="steps">
+    <div class="st rv"><h3>Survei titik</h3><p>Koordinat, jarak, waktu tempuh, kondisi jalan, dan trotoar tiap sekolah dicatat di lapangan.</p></div>
+    <div class="st rv"><h3>Simpan di database</h3><p>Data dikelola dalam SQLite dan disajikan lewat API; sekolah dapat ditambah atau dihapus.</p></div>
+    <div class="st rv"><h3>Analisis skor</h3><p>Skor 0–100 dari kondisi jalan, pedestrian, waktu, dan jarak, lalu dikelompokkan Tinggi, Sedang, Rendah.</p></div>
+    <div class="st rv"><h3>Visualisasi</h3><p>Ikon, warna, garis, dan polygon di peta ditambah grafik di dashboard untuk membaca pola.</p></div>
+  </div></section>
+
+<section class="s" style="padding-top:1rem"><div class="band rv"><h2>Siap menjelajah datanya?</h2><p>Buka peta, filter berdasarkan kondisi jalan, lalu klik ikon sekolah untuk melihat foto dan analisisnya.</p><a class="btn" href="peta.html"><i data-i="map" data-s="17"></i>Buka peta sekarang</a></div></section>
+<section class="s" style="padding-top:0"><div class="tech rv"><span>OpenLayers</span><span>Express</span><span>SQLite</span><span>GeoJSON</span><span>OSRM</span><span>Valhalla</span><span>Chart.js</span><span>OpenStreetMap</span></div></section>
+<footer>Proyek SIG · Survei Aksesibilitas Sekolah Menengah Pekanbaru 2026</footer>
+<script src="js/ikon.js"></script><script src="js/data.js"></script>
+<script>
+Ikon.hidrasi();document.querySelectorAll("[data-logo]").forEach(e=>e.outerHTML=Ikon.logo(38));
+const ti=()=>document.getElementById("tema").innerHTML=Ikon.ikon(document.documentElement.dataset.tema==="gelap"?"sun":"moon");ti();
+document.getElementById("tema").onclick=()=>{setTema(document.documentElement.dataset.tema==="gelap"?"terang":"gelap");ti()};
+// pin melayang di ilustrasi
+[[30,62,"SMA","#3b82f6",0],[46,44,"SMK","#f97316",.6],[63,36,"MAN","#22c55e",1.1],[30,36,"SMA","#16a34a",1.6],[70,60,"SMK","#f59e0b",.3],[52,70,"SMA","#dc2626",.9]].forEach(([x,y,j,c,d])=>{const i=document.createElement("img");i.className="vp";i.src=Ikon.pin(j,c);i.style.cssText=`left:${x}%;top:${y}%;animation-delay:-${d}s`;document.getElementById("vp").appendChild(i)});
+// angka berjalan
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+function hitung(el,to){const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1200);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}
+document.querySelectorAll("[data-n]").forEach(e=>hitung(e,+e.dataset.n));
+loadSchools().then(g=>{const f=g.features,k=new Set(f.map(x=>(x.properties.alamat||"").split(",").map(s=>s.trim())).map(t=>{const i=t.findIndex(s=>/^Kota Pekanbaru/i.test(s));return i>0?t[i-1].replace(/^Rumbai.*/i,"Rumbai"):"?"}));
+ const m=document.querySelectorAll("[data-n]");hitung(m[0],f.length);hitung(m[1],k.size);}).catch(()=>{});
+</script>
+</body></html>

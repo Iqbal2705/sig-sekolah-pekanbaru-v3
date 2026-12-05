@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard · SIG Sekolah Pekanbaru</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%236366f1'/%3E%3Cpath d='M24 8c-6 0-11 4.700-11 10.500 0 7.500 11 19 11 19s11-11.500 11-19C35 12.700 30 8 24 8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/dash.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html"><span data-logo></span><span><b>SIG Sekolah Pekanbaru</b><small>Survei Aksesibilitas 2026</small></span></a>
+  <nav class="links"><a href="index.html"><i data-i="home"></i><span>Beranda</span></a><a href="peta.html"><i data-i="map"></i><span>Peta</span></a><a class="on" href="dashboard.html"><i data-i="chart"></i><span>Dashboard</span></a></nav>
+  <button class="ibtn" id="tema" title="Ganti tema"></button>
+</header>
+<main class="dash">
+  <section class="dhead">
+    <div><span class="badge pri"><i data-i="zap" data-s="12"></i>Analisis interaktif</span><h1>Dashboard Aksesibilitas Sekolah</h1><p>Ringkasan 30 sekolah menengah di Pekanbaru: kondisi jalan, trotoar, waktu tempuh, dan skor aksesibilitas. Klik grafik atau ubah bobot untuk mengeksplorasi.</p></div>
+    <div class="dctl">
+      <div class="chips" id="dJenis"><span class="chip on" data-j="">Semua</span><span class="chip" data-j="SMA">SMA</span><span class="chip" data-j="SMK">SMK</span><span class="chip" data-j="MAN">MAN</span></div>
+      <select class="sel" id="dKec" style="width:auto"><option value="">Semua kecamatan</option></select>
+      <button class="btn" id="dCsv"><i data-i="download" data-s="15"></i>Unduh CSV</button>
+      <a class="btn pri" href="peta.html"><i data-i="map" data-s="15"></i>Buka peta</a>
+    </div>
+  </section>
+  <section class="kg" id="kpi"></section>
+  <section class="grid g3">
+    <article class="card"><h3><i data-i="pie" data-s="16"></i>Komposisi jenis</h3><div class="cv"><canvas id="cJenis"></canvas></div></article>
+    <article class="card"><h3><i data-i="road" data-s="16"></i>Kondisi jalan <span class="sb">baik vs buruk</span></h3><div class="cv"><canvas id="cKond"></canvas></div></article>
+    <article class="card"><h3><i data-i="target" data-s="16"></i>Kelas aksesibilitas</h3><div class="cv"><canvas id="cKelas"></canvas></div></article>
+  </section>
+  <section class="grid g2">
+    <article class="card"><h3><i data-i="trend" data-s="16"></i>Jarak vs waktu tempuh <span class="sb">tiap titik = 1 sekolah · klik untuk detail</span></h3><div class="cv tall"><canvas id="cScatter"></canvas></div></article>
+    <article class="card"><h3><i data-i="pin" data-s="16"></i>Rata-rata skor per kecamatan</h3><div class="cv tall"><canvas id="cKec"></canvas></div></article>
+  </section>
+  <section class="grid g3">
+    <article class="card"><h3><i data-i="walk" data-s="16"></i>Pedestrian × kondisi jalan <span class="sb">jumlah sekolah</span></h3><div id="heat"></div></article>
+    <article class="card"><h3><i data-i="gauge" data-s="16"></i>Profil komponen skor</h3><div class="cv"><canvas id="cRadar"></canvas></div></article>
+    <article class="card" id="wcard"><h3><i data-i="sliders" data-s="16"></i>Simulasi bobot <span class="sb">what-if</span></h3><div id="wts"></div><p class="note">Geser bobot untuk melihat bagaimana peringkat berubah. Bobot otomatis dinormalkan (jumlah = 100%).</p><button class="btn sm" id="wReset">Kembalikan bobot awal</button></article>
+  </section>
+  <section class="grid g2">
+    <article class="card"><h3><i data-i="thumbup" data-s="16"></i>Akses terbaik</h3><div id="best"></div></article>
+    <article class="card"><h3><i data-i="alert" data-s="16"></i>Prioritas perbaikan</h3><div id="worst"></div></article>
+  </section>
+  <section class="card"><h3><i data-i="list" data-s="16"></i>Tabel seluruh sekolah <span class="sb">klik judul kolom untuk mengurutkan</span></h3>
+    <div class="tw"><table id="tbl"><thead></thead><tbody></tbody></table></div></section>
+  <p class="note" style="text-align:center;margin:1.5rem 0">Data survei lapangan 2026 · skor = kombinasi berbobot kondisi jalan, pedestrian, waktu tempuh, dan jarak.</p>
+</main>
+<script src="vendor/chart.umd.js"></script>
+<script src="js/ikon.js"></script><script src="js/analisis.js"></script><script src="js/data.js"></script><script src="js/dash.js"></script>
+</body></html>

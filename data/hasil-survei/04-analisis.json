@@ -1,0 +1,436 @@
+{
+ "dibuat": "2026-12-01T13:01:59.587Z",
+ "metode": {
+  "deskripsi": "Skor aksesibilitas 0-100 = bobot x nilai(kondisi jalan, pedestrian, waktu tempuh, jarak). Zona = buffer radius tetap dari titik sekolah.",
+  "bobot": {
+   "kondisi": 0.35,
+   "pedestrian": 0.25,
+   "waktu": 0.25,
+   "jarak": 0.15
+  },
+  "nilai_kondisi_jalan": {
+   "Baik": 100,
+   "Sedikit Baik": 70,
+   "Sedikit Buruk": 40,
+   "Buruk": 10
+  },
+  "nilai_pedestrian": {
+   "Ada": 100,
+   "Ada sebagian": 55,
+   "Tidak Ada": 10
+  },
+  "waktu_nol_pada_menit": 30,
+  "jarak_nol_pada_km": 3.5,
+  "kelas": [
+   {
+    "kelas": "Tinggi",
+    "skor_min": 70
+   },
+   {
+    "kelas": "Sedang",
+    "skor_min": 50
+   },
+   {
+    "kelas": "Rendah",
+    "skor_min": 0
+   }
+  ],
+  "zona_aksesibilitas_m": 500,
+  "buffer_wilayah_m": 300,
+  "polyline": "Jalur hasil digitasi survei lapangan (Avenza Maps), tiap ruas dikaitkan ke sekolah terdekat. Cadangan bila tidak ada: MST garis lurus.",
+  "polygon_wilayah": "Wilayah per kecamatan = gabungan koridor akses sekolah-sekolahnya (mengikuti jalur survei, selalu memuat sekolah).",
+  "polygon_analisis": "Koridor akses per sekolah: buffer 110 m di sepanjang jalur survei + lingkaran 160 m di titik sekolah."
+ },
+ "umum": {
+  "jumlah": 30,
+  "rata_skor": 60.35,
+  "rata_waktu_menit": 8.73,
+  "rata_jarak_km": 1.36,
+  "panjang_jalur_km": 66.45,
+  "jumlah_segmen_jalur": 50,
+  "jumlah_wilayah": 8,
+  "total_panjang_jalur_km": 66.45,
+  "segmen_mengikuti_jalan": 50,
+  "wilayah_sesuai_peta": 8,
+  "zona_sesuai_peta": 30,
+  "rata_kecepatan_kmh": 9.34
+ },
+ "per_jenis": {
+  "MAN": {
+   "jumlah": 2,
+   "rata_skor": 69.01,
+   "rata_waktu_menit": 10,
+   "rata_jarak_km": 1.53
+  },
+  "SMA": {
+   "jumlah": 12,
+   "rata_skor": 65.15,
+   "rata_waktu_menit": 8.67,
+   "rata_jarak_km": 1.31
+  },
+  "SMK": {
+   "jumlah": 16,
+   "rata_skor": 55.67,
+   "rata_waktu_menit": 8.63,
+   "rata_jarak_km": 1.38
+  }
+ },
+ "per_kondisi_jalan": {
+  "Baik": {
+   "jumlah": 13,
+   "rata_skor": 76.1,
+   "rata_waktu_menit": 8.62,
+   "rata_jarak_km": 1.28
+  },
+  "Buruk": {
+   "jumlah": 4,
+   "rata_skor": 29.93,
+   "rata_waktu_menit": 10,
+   "rata_jarak_km": 1.81
+  },
+  "Sedikit Baik": {
+   "jumlah": 4,
+   "rata_skor": 62.42,
+   "rata_waktu_menit": 10.25,
+   "rata_jarak_km": 1.7
+  },
+  "Sedikit Buruk": {
+   "jumlah": 9,
+   "rata_skor": 50.2,
+   "rata_waktu_menit": 7.67,
+   "rata_jarak_km": 1.15
+  }
+ },
+ "per_pedestrian": {
+  "Ada": {
+   "jumlah": 5,
+   "rata_skor": 80.28,
+   "rata_waktu_menit": 10.4,
+   "rata_jarak_km": 1.6
+  },
+  "Ada sebagian": {
+   "jumlah": 11,
+   "rata_skor": 68.44,
+   "rata_waktu_menit": 8.73,
+   "rata_jarak_km": 1.26
+  },
+  "Tidak Ada": {
+   "jumlah": 14,
+   "rata_skor": 46.87,
+   "rata_waktu_menit": 8.14,
+   "rata_jarak_km": 1.36
+  }
+ },
+ "per_kelas": {
+  "Rendah": {
+   "jumlah": 9,
+   "rata_skor": 38.28,
+   "rata_waktu_menit": 8.67,
+   "rata_jarak_km": 1.48
+  },
+  "Sedang": {
+   "jumlah": 11,
+   "rata_skor": 60.05,
+   "rata_waktu_menit": 10.18,
+   "rata_jarak_km": 1.55
+  },
+  "Tinggi": {
+   "jumlah": 10,
+   "rata_skor": 80.53,
+   "rata_waktu_menit": 7.2,
+   "rata_jarak_km": 1.06
+  }
+ },
+ "per_kecamatan": {
+  "Bukit Raya": {
+   "jumlah": 1,
+   "rata_skor": 25.87,
+   "rata_waktu_menit": 13,
+   "rata_jarak_km": 2.17
+  },
+  "Lima Puluh": {
+   "jumlah": 3,
+   "rata_skor": 73.87,
+   "rata_waktu_menit": 5.33,
+   "rata_jarak_km": 0.8
+  },
+  "Marpoyan Damai": {
+   "jumlah": 3,
+   "rata_skor": 58.2,
+   "rata_waktu_menit": 8.67,
+   "rata_jarak_km": 1.3
+  },
+  "Rumbai": {
+   "jumlah": 2,
+   "rata_skor": 76.1,
+   "rata_waktu_menit": 8.5,
+   "rata_jarak_km": 1.3
+  },
+  "Rumbai Pesisir": {
+   "jumlah": 3,
+   "rata_skor": 64.68,
+   "rata_waktu_menit": 16.33,
+   "rata_jarak_km": 2.5
+  },
+  "Sail": {
+   "jumlah": 7,
+   "rata_skor": 67.58,
+   "rata_waktu_menit": 8,
+   "rata_jarak_km": 1.26
+  },
+  "Sukajadi": {
+   "jumlah": 3,
+   "rata_skor": 70.66,
+   "rata_waktu_menit": 5.33,
+   "rata_jarak_km": 0.73
+  },
+  "Tampan": {
+   "jumlah": 8,
+   "rata_skor": 44.64,
+   "rata_waktu_menit": 8.63,
+   "rata_jarak_km": 1.42
+  }
+ },
+ "peringkat": [
+  {
+   "peringkat": 1,
+   "id": 12,
+   "nama": "SMA Negeri 1 Pekanbaru",
+   "kecamatan": "Lima Puluh",
+   "skor": 89.45,
+   "kelas": "Tinggi"
+  },
+  {
+   "peringkat": 2,
+   "id": 5,
+   "nama": "SMK Negeri 2 Pekanbaru",
+   "kecamatan": "Sail",
+   "skor": 86.07,
+   "kelas": "Tinggi"
+  },
+  {
+   "peringkat": 3,
+   "id": 14,
+   "nama": "MAN 2 Pekanbaru",
+   "kecamatan": "Sail",
+   "skor": 83.55,
+   "kelas": "Tinggi"
+  },
+  {
+   "peringkat": 4,
+   "id": 18,
+   "nama": "SMA Muhammadiyah 1 Pekanbaru",
+   "kecamatan": "Sukajadi",
+   "skor": 83.06,
+   "kelas": "Tinggi"
+  },
+  {
+   "peringkat": 5,
+   "id": 17,
+   "nama": "SMK Muhammadiyah 2 Pekanbaru",
+   "kecamatan": "Sukajadi",
+   "skor": 82.55,
+   "kelas": "Tinggi"
+  },
+  {
+   "peringkat": 6,
+   "id": 0,
+   "nama": "SMA Negeri 3 Pekanbaru",
+   "kecamatan": "Rumbai",
+   "skor": 78.42,
+   "kelas": "Tinggi"
+  },
+  {
+   "peringkat": 7,
+   "id": 6,
+   "nama": "SMA Negeri 8 Pekanbaru",
+   "kecamatan": "Sail",
+   "skor": 78.23,
+   "kelas": "Tinggi"
+  },
+  {
+   "peringkat": 8,
+   "id": 16,
+   "nama": "SMK Hasanah Pekanbaru",
+   "kecamatan": "Marpoyan Damai",
+   "skor": 78.2,
+   "kelas": "Tinggi"
+  },
+  {
+   "peringkat": 9,
+   "id": 1,
+   "nama": "SMK Negeri 5 Pekanbaru",
+   "kecamatan": "Rumbai",
+   "skor": 73.77,
+   "kelas": "Tinggi"
+  },
+  {
+   "peringkat": 10,
+   "id": 11,
+   "nama": "SMA Negeri 9 Pekanbaru",
+   "kecamatan": "Lima Puluh",
+   "skor": 72.02,
+   "kelas": "Tinggi"
+  },
+  {
+   "peringkat": 11,
+   "id": 2,
+   "nama": "SMK Negeri 7 Pekanbaru",
+   "kecamatan": "Rumbai Pesisir",
+   "skor": 69.35,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 12,
+   "id": 13,
+   "nama": "SMA Handayani Pekanbaru",
+   "kecamatan": "Sail",
+   "skor": 68.21,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 13,
+   "id": 3,
+   "nama": "SMA Negeri Olahraga Provinsi Riau",
+   "kecamatan": "Rumbai Pesisir",
+   "skor": 64.92,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 14,
+   "id": 22,
+   "nama": "SMK ABDURRAB",
+   "kecamatan": "Tampan",
+   "skor": 64.02,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 15,
+   "id": 10,
+   "nama": "SMK Negeri 1 Pekanbaru",
+   "kecamatan": "Lima Puluh",
+   "skor": 60.15,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 16,
+   "id": 4,
+   "nama": "SMA IT Al-Ittihad",
+   "kecamatan": "Rumbai Pesisir",
+   "skor": 59.76,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 17,
+   "id": 9,
+   "nama": "SMK Negeri 3 Pekanbaru",
+   "kecamatan": "Sail",
+   "skor": 57.2,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 18,
+   "id": 25,
+   "nama": "SMK Taruna Pekanbaru",
+   "kecamatan": "Tampan",
+   "skor": 55.13,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 19,
+   "id": 20,
+   "nama": "MAN 1 Pekanbaru",
+   "kecamatan": "Marpoyan Damai",
+   "skor": 54.46,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 20,
+   "id": 7,
+   "nama": "SMK Labor Binaan FKIP UNRI",
+   "kecamatan": "Sail",
+   "skor": 54.33,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 21,
+   "id": 28,
+   "nama": "SMA Negeri 15 Pekanbaru",
+   "kecamatan": "Tampan",
+   "skor": 53.05,
+   "kelas": "Sedang"
+  },
+  {
+   "peringkat": 22,
+   "id": 23,
+   "nama": "SMA An Namiroh",
+   "kecamatan": "Tampan",
+   "skor": 47.24,
+   "kelas": "Rendah"
+  },
+  {
+   "peringkat": 23,
+   "id": 19,
+   "nama": "SMK Masmur Pekanbaru",
+   "kecamatan": "Sukajadi",
+   "skor": 46.38,
+   "kelas": "Rendah"
+  },
+  {
+   "peringkat": 24,
+   "id": 8,
+   "nama": "SMA Al Azhar Syifa Budi Pekanbaru II",
+   "kecamatan": "Sail",
+   "skor": 45.44,
+   "kelas": "Rendah"
+  },
+  {
+   "peringkat": 25,
+   "id": 27,
+   "nama": "SMK Muhammadiyah 3 Pekanbaru",
+   "kecamatan": "Tampan",
+   "skor": 43.81,
+   "kelas": "Rendah"
+  },
+  {
+   "peringkat": 26,
+   "id": 21,
+   "nama": "SMA Negeri 5 Pekanbaru",
+   "kecamatan": "Marpoyan Damai",
+   "skor": 41.95,
+   "kelas": "Rendah"
+  },
+  {
+   "peringkat": 27,
+   "id": 24,
+   "nama": "SMK Kansai Pekanbaru",
+   "kecamatan": "Tampan",
+   "skor": 35.48,
+   "kelas": "Rendah"
+  },
+  {
+   "peringkat": 28,
+   "id": 26,
+   "nama": "SMK Negeri 4 Pekanbaru",
+   "kecamatan": "Tampan",
+   "skor": 31.62,
+   "kelas": "Rendah"
+  },
+  {
+   "peringkat": 29,
+   "id": 29,
+   "nama": "SMK Kehutanan Negeri Pekanbaru",
+   "kecamatan": "Tampan",
+   "skor": 26.76,
+   "kelas": "Rendah"
+  },
+  {
+   "peringkat": 30,
+   "id": 15,
+   "nama": "SMK PGRI Pekanbaru",
+   "kecamatan": "Bukit Raya",
+   "skor": 25.87,
+   "kelas": "Rendah"
+  }
+ ]
+}

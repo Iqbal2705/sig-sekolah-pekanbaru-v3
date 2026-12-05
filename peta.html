@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peta · SIG Sekolah Pekanbaru</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%236366f1'/%3E%3Cpath d='M24 8c-6 0-11 4.700-11 10.500 0 7.500 11 19 11 19s11-11.500 11-19C35 12.700 30 8 24 8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="vendor/ol.css"><link rel="stylesheet" href="css/app.css">
+</head>
+<body class="peta">
+<header class="nav">
+  <a class="brand" href="index.html"><span data-logo></span><span><b>SIG Sekolah Pekanbaru</b><small>Survei Aksesibilitas 2026</small></span></a>
+  <nav class="links">
+    <a href="index.html"><i data-i="home"></i><span>Beranda</span></a>
+    <a class="on" href="peta.html"><i data-i="map"></i><span>Peta</span></a>
+    <a href="dashboard.html"><i data-i="chart"></i><span>Dashboard</span></a>
+  </nav>
+  <button class="ibtn" id="tema" title="Ganti tema"><i data-i="moon"></i></button>
+  <button class="ibtn mob" id="mL" title="Menu" style="display:none"><i data-i="sliders"></i></button>
+  <button class="ibtn mob" id="mR" title="Informasi" style="display:none"><i data-i="info"></i></button>
+</header>
+
+<div class="app" id="app">
+  <!-- ========== KIRI: MENU ========== -->
+  <aside class="side l" id="kiri">
+    <div class="searchbox">
+      <div class="sbar" id="sbar"><i data-i="search"></i><input id="q" placeholder="Cari sekolah, kecamatan, atau lokasi…" autocomplete="off" aria-label="Pencarian"><span class="clr" id="qclr"><i data-i="x" data-s="16"></i></span></div>
+      <div class="chips" id="schips">
+        <span class="chip on" data-j="">Semua</span><span class="chip" data-j="SMA"><i data-i="cap" data-s="13"></i>SMA</span><span class="chip" data-j="SMK"><i data-i="wrench" data-s="13"></i>SMK</span><span class="chip" data-j="MAN"><i data-i="mosque" data-s="13"></i>MAN</span><span class="chip" data-j="_lokasi"><i data-i="pin" data-s="13"></i>Lokasi</span>
+      </div>
+      <div id="sres"></div>
+    </div>
+    <div class="tabs" id="tkiri">
+      <button class="tab on" data-p="pFilter"><i data-i="filter" data-s="16"></i>Filter</button>
+      <button class="tab" data-p="pLayer"><i data-i="layers" data-s="16"></i>Layer</button>
+      <button class="tab" data-p="pDaftar"><i data-i="list" data-s="16"></i>Daftar <span class="badge pri" id="nDaftar">0</span></button>
+    </div>
+
+    <div class="pane on" id="pFilter">
+      <div class="hint" id="ringkasFilter"></div>
+      <div class="sec"><h4><i data-i="road" data-s="14"></i>Kondisi jalan</h4>
+        <div class="grp baik"><div class="gh"><i data-i="thumbup" data-s="14"></i>Indikator baik<span class="gt" id="tBaik"></span></div><div id="fKondBaik"></div></div>
+        <div class="grp buruk"><div class="gh"><i data-i="thumbdown" data-s="14"></i>Indikator buruk<span class="gt" id="tBuruk"></span></div><div id="fKondBuruk"></div></div>
+      </div>
+      <div class="sec"><h4><i data-i="walk" data-s="14"></i>Pedestrian (trotoar)</h4>
+        <div class="grp baik"><div class="gh"><i data-i="thumbup" data-s="14"></i>Baik</div><div id="fPedBaik"></div></div>
+        <div class="grp sedang"><div class="gh"><i data-i="alert" data-s="14"></i>Sebagian</div><div id="fPedSedang"></div></div>
+        <div class="grp buruk"><div class="gh"><i data-i="thumbdown" data-s="14"></i>Buruk</div><div id="fPedBuruk"></div></div>
+      </div>
+      <div class="sec"><h4><i data-i="target" data-s="14"></i>Kelas aksesibilitas (hasil analisis)</h4><div id="fKelas"></div></div>
+      <div class="sec"><h4><i data-i="pin" data-s="14"></i>Kecamatan <span style="font-weight:500;text-transform:none;letter-spacing:0">(Ctrl/Shift untuk banyak)</span></h4><select id="fKec" multiple size="6" aria-label="Filter kecamatan"></select></div>
+      <div class="sec"><h4><i data-i="clock" data-s="14"></i>Waktu tempuh maks: <b id="wLabel" style="color:var(--pri)">20</b> menit</h4><input type="range" id="fWaktu" min="4" max="20" value="20">
+        <h4 style="margin-top:.8rem"><i data-i="route" data-s="14"></i>Jarak maks: <b id="jLabel" style="color:var(--pri)">3.5</b> km</h4><input type="range" id="fJarak" min="0.5" max="3.5" step="0.05" value="3.5"></div>
+      <div style="display:flex;gap:.5rem"><button class="btn" id="reset" style="flex:1"><i data-i="x" data-s="15"></i>Reset filter</button><button class="btn" id="fit" style="flex:1"><i data-i="locate" data-s="15"></i>Lihat semua</button></div>
+    </div>
+
+    <div class="pane" id="pLayer">
+      <div class="sec"><h4><i data-i="map" data-s="14"></i>Peta dasar</h4>
+        <label class="opt"><input type="radio" name="base" value="osm" checked>OpenStreetMap</label>
+        <label class="opt"><input type="radio" name="base" value="jalan">Esri Jalan</label>
+        <label class="opt"><input type="radio" name="base" value="terang">Esri Abu-abu Terang</label>
+        <label class="opt"><input type="radio" name="base" value="gelap">Esri Abu-abu Gelap</label>
+        <label class="opt"><input type="radio" name="base" value="topo">OpenTopoMap (kontur)</label>
+        <label class="opt"><input type="radio" name="base" value="esri">Citra Satelit (Esri)</label></div>
+      <div class="sec"><h4><i data-i="pin" data-s="14"></i>Layer titik (ikon sekolah)</h4><div id="lyrJenis"></div>
+        <label class="opt"><input type="checkbox" id="lbl">Label nama sekolah</label></div>
+      <div class="sec"><h4><i data-i="layers" data-s="14"></i>Layer garis &amp; area</h4>
+        <label class="opt"><input type="checkbox" id="lJalur" checked><span class="dot" style="background:#6366f1;color:#6366f1;border-radius:3px;height:5px"></span>Jalur survei (polyline hasil digitasi)</label>
+        <label class="opt"><input type="checkbox" id="lWil" checked><span class="dot" style="background:#06b6d433;border:2px solid #06b6d4;border-radius:3px"></span>Wilayah kecamatan (polygon)</label>
+        <label class="opt"><input type="checkbox" id="lZona"><span class="dot" style="background:#f59e0b55;border:2px solid #f59e0b;border-radius:3px"></span>Koridor akses sekolah (polygon analisis)</label></div>
+      <div class="sec"><h4><i data-i="plus" data-s="14"></i>Kelola data</h4>
+        <button class="btn pri" id="add" style="width:100%"><i data-i="plus" data-s="16"></i>Tambah sekolah</button>
+        <div class="addbar" id="addbar" style="margin-top:.5rem"><i data-i="pin" data-s="16"></i>Klik lokasi pada peta…</div></div>
+      <div class="sec"><h4><i data-i="download" data-s="14"></i>Unduh data hasil survei</h4>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:.4rem">
+          <button class="btn sm" data-dl="titik"><i data-i="pin" data-s="14"></i>Point</button><button class="btn sm" data-dl="garis"><i data-i="route" data-s="14"></i>Polyline</button>
+          <button class="btn sm" data-dl="wilayah"><i data-i="layers" data-s="14"></i>Polygon</button><button class="btn sm" data-dl="zona"><i data-i="target" data-s="14"></i>Analisis</button>
+          <button class="btn sm" data-dl="ringkasan"><i data-i="chart" data-s="14"></i>Ringkasan .json</button><button class="btn sm pri" data-dl="zip"><i data-i="download" data-s="14"></i>Semua .zip</button></div>
+        <p class="note" style="margin-top:.5rem">Mengunduh data terkini, termasuk sekolah yang ditambah/dihapus.</p></div>
+    </div>
+
+    <div class="pane" id="pDaftar">
+      <div style="display:flex;gap:.4rem;margin-bottom:.6rem"><div class="sbar" style="flex:1"><i data-i="filter" data-s="15"></i><input id="qList" placeholder="Saring daftar…"></div>
+        <select class="sel" id="urut" style="width:auto"><option value="skor">Skor ↓</option><option value="skorA">Skor ↑</option><option value="nama">Nama A–Z</option><option value="waktu">Waktu ↑</option></select></div>
+      <div id="daftar"></div>
+    </div>
+  </aside>
+
+  <!-- ========== TENGAH: PETA ========== -->
+  <main class="mapwrap">
+    <div id="map"></div>
+    <div class="fl modebar" role="group" aria-label="Warna ikon"><span class="lb"><i data-i="palette" data-s="14"></i>Warna ikon</span>
+      <button data-m="jenis" class="on">Jenis</button><button data-m="kondisi">Kondisi jalan</button><button data-m="pedestrian">Pedestrian</button><button data-m="kelas">Kelas analisis</button></div>
+    <div class="fl tools"><button class="ibtn" id="zi" title="Perbesar"><i data-i="plus"></i></button><button class="ibtn" id="zo" title="Perkecil"><svg class="ik" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/></svg></button><button class="ibtn" id="gps" title="Lokasi saya"><i data-i="locate"></i></button></div>
+    <div class="fl statusbar" id="statusbar"></div>
+    <button class="fl ptoggle l" id="tL" title="Sembunyikan menu"><i data-i="panell" data-s="15"></i></button>
+    <button class="fl ptoggle r" id="tR" title="Sembunyikan info"><i data-i="panel" data-s="15"></i></button>
+    <div class="tipbox" id="tip"></div>
+    <div id="load"><div><div class="spin"></div>Memuat peta…</div></div>
+  </main>
+
+  <!-- ========== KANAN: INFORMASI ========== -->
+  <aside class="side r" id="kanan">
+    <div class="tabs" id="tkanan">
+      <button class="tab on" data-p="rRingkas"><i data-i="chart" data-s="16"></i>Ringkasan</button>
+      <button class="tab" data-p="rSekolah"><i data-i="school" data-s="16"></i>Sekolah</button>
+      <button class="tab" data-p="rArah"><i data-i="nav" data-s="16"></i>Arah</button>
+      <button class="tab" data-p="rLegenda"><i data-i="palette" data-s="16"></i>Legenda</button>
+      <button class="tab" data-p="rData"><i data-i="database" data-s="16"></i>Data</button>
+    </div>
+    <div class="pane on" id="rRingkas"></div>
+    <div class="pane" id="rSekolah"><div class="empty"><i data-i="school" data-s="40"></i><p>Klik ikon sekolah pada peta atau pilih dari daftar untuk melihat foto dan informasi lengkapnya.</p></div></div>
+    <div class="pane" id="rArah"></div>
+    <div class="pane" id="rLegenda"></div>
+    <div class="pane" id="rData"></div>
+  </aside>
+</div>
+<div id="toast"></div>
+
+<div id="modal" class="modal"><form id="form" class="box">
+  <h3><i data-i="plus"></i>Tambah sekolah baru</h3>
+  <label class="fld"><span>Nama sekolah *</span><input name="nama" required maxlength="120"></label>
+  <label class="fld"><span>Alamat / nama jalan</span><input name="alamat" maxlength="160" placeholder="…, Sukajadi, Kota Pekanbaru, Riau"></label>
+  <div class="two"><label class="fld"><span>Jenis</span><select name="jenis"><option>SMA</option><option>SMK</option><option>MAN</option></select></label>
+    <label class="fld"><span>Kondisi jalan</span><select name="kondisi"><option>Baik</option><option>Sedikit Baik</option><option>Sedikit Buruk</option><option>Buruk</option></select></label></div>
+  <div class="two"><label class="fld"><span>Pedestrian</span><select name="pedestrian"><option>Ada</option><option>Ada sebagian</option><option>Tidak Ada</option></select></label>
+    <label class="fld"><span>Transportasi</span><input name="transportasi" value="Motor dan Mobil"></label></div>
+  <div class="two"><label class="fld"><span>Jarak (km)</span><input name="jarak_km" type="number" step="0.01" min="0" required></label>
+    <label class="fld"><span>Waktu tempuh (menit)</span><input name="waktu_menit" type="number" min="0" required></label></div>
+  <div class="two"><label class="fld"><span>Latitude</span><input name="lat" type="number" step="any" required></label><label class="fld"><span>Longitude</span><input name="lon" type="number" step="any" required></label></div>
+  <label class="fld"><span>Foto sekolah (opsional)</span><input type="file" name="foto" id="fFoto" accept="image/jpeg,image/png,image/webp"></label>
+  <div id="fPrev" style="display:none;margin:-.2rem 0 .7rem"><img alt="Pratinjau foto" style="width:100%;max-height:180px;object-fit:cover;border-radius:12px;border:1px solid var(--line)"></div>
+  <label class="fld"><span>Keterangan</span><textarea name="keterangan" rows="2" maxlength="300"></textarea></label>
+  <div class="row"><button type="button" class="btn" id="cancel">Batal</button><button class="btn pri" type="submit">Simpan</button></div>
+</form></div>
+<input type="file" id="batasIn" accept=".geojson,.json,application/geo+json,application/json" hidden>
+<input type="file" id="fotoIn" accept="image/jpeg,image/png,image/webp" hidden>
+
+<script src="vendor/ol.js"></script><script src="vendor/turf.min.js"></script>
+<script src="js/ikon.js"></script><script src="js/analisis.js"></script><script src="js/geo.js"></script><script src="js/zip.js"></script><script src="js/data.js"></script><script src="js/map.js"></script>
+</body></html>

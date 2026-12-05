@@ -1,0 +1,665 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.429080652405,
+     0.570684237567611
+    ]
+   },
+   "properties": {
+    "id": 0,
+    "nama": "SMA Negeri 3 Pekanbaru",
+    "alamat": "Jl. Yos Sudarso No.depan, Stadion, Rumbai Timur, Kota Pekanbaru, Riau 28266",
+    "jenis": "SMA",
+    "kondisi": "Baik",
+    "jarak_km": 1.05,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 7,
+    "keterangan": "Jalan nya bagus dan layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.428976456798,
+     0.573334274543234
+    ]
+   },
+   "properties": {
+    "id": 1,
+    "nama": "SMK Negeri 5 Pekanbaru",
+    "alamat": "Jl. Yos Sudarso No.depan, Stadion, Rumbai Timur, Kota Pekanbaru, Riau 28265",
+    "jenis": "SMK",
+    "kondisi": "Baik",
+    "jarak_km": 1.55,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 10,
+    "keterangan": "Jalan nya bagus dan layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.429475474219,
+     0.578020411232474
+    ]
+   },
+   "properties": {
+    "id": 2,
+    "nama": "SMK Negeri 7 Pekanbaru",
+    "alamat": "Jl. Yos Sudarso, Lembah Damai, Rumbai, Kota Pekanbaru, Riau 28282",
+    "jenis": "SMK",
+    "kondisi": "Baik",
+    "jarak_km": 2.0,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 13,
+    "keterangan": "Jalan nya bagus dan layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.429486946671,
+     0.575283448752872
+    ]
+   },
+   "properties": {
+    "id": 3,
+    "nama": "SMA Negeri Olahraga Provinsi Riau",
+    "alamat": "Jl. Yos Sudarso, Lembah Damai, Rumbai, Kota Pekanbaru, Riau 28266",
+    "jenis": "SMA",
+    "kondisi": "Baik",
+    "jarak_km": 2.45,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 16,
+    "keterangan": "Jalan nya bagus dan layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.433974722408,
+     0.57497520146284
+    ]
+   },
+   "properties": {
+    "id": 4,
+    "nama": "SMA IT Al-Ittihad",
+    "alamat": "Jl. Yos Sudarso, Lembah Damai, Rumbai, Kota Pekanbaru, Riau 28266",
+    "jenis": "SMA",
+    "kondisi": "Sedikit Baik",
+    "jarak_km": 3.05,
+    "pedestrian": "Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 20,
+    "keterangan": "Jalan nya sedikit rusak tetapi masih layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.455799759687,
+     0.510297754550465
+    ]
+   },
+   "properties": {
+    "id": 5,
+    "nama": "SMK Negeri 2 Pekanbaru",
+    "alamat": "Jl. Pattimura, Cinta Raja, Sail, Kota Pekanbaru, Riau 28131",
+    "jenis": "SMK",
+    "kondisi": "Baik",
+    "jarak_km": 1.5,
+    "pedestrian": "Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 9,
+    "keterangan": "Jalan nya bagus dan layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.458527689432,
+     0.509513390505911
+    ]
+   },
+   "properties": {
+    "id": 6,
+    "nama": "SMA Negeri 8 Pekanbaru",
+    "alamat": "Jl. Abdul Muis No.14, Cinta Raja, Sail, Kota Pekanbaru, Riau 28127",
+    "jenis": "SMA",
+    "kondisi": "Baik",
+    "jarak_km": 0.9,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 8,
+    "keterangan": "Jalan nya bagus dan layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.462735968991,
+     0.515868319993371
+    ]
+   },
+   "properties": {
+    "id": 7,
+    "nama": "SMK Labor Binaan FKIP UNRI",
+    "alamat": "Jl. Thamrin No.97, Suka Maju, Sail, Kota Pekanbaru, Riau 28132",
+    "jenis": "SMK",
+    "kondisi": "Sedikit Baik",
+    "jarak_km": 1.4,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 8,
+    "keterangan": "Jalan nya sedikit rusak tetapi masih layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.458434000993,
+     0.519274379317847
+    ]
+   },
+   "properties": {
+    "id": 8,
+    "nama": "SMA Al Azhar Syifa Budi Pekanbaru II",
+    "alamat": "Jl. Letjend.S.Parman No.27 A, Suka Mulia, Sail, Kota Pekanbaru, Riau 28126",
+    "jenis": "SMA",
+    "kondisi": "Sedikit Buruk",
+    "jarak_km": 1.22,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 7,
+    "keterangan": "Jalan nya sedikit rusak tetapi masih layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.456293088878,
+     0.521930785880729
+    ]
+   },
+   "properties": {
+    "id": 9,
+    "nama": "SMK Negeri 3 Pekanbaru",
+    "alamat": "Jl. Dr. Sutomo No.110, Suka Mulia, Sail, Kota Pekanbaru, Riau 28166",
+    "jenis": "SMK",
+    "kondisi": "Sedikit Buruk",
+    "jarak_km": 1.1,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 7,
+    "keterangan": "Jalan nya sedikit rusak tetapi masih layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.459067523892,
+     0.526101774537564
+    ]
+   },
+   "properties": {
+    "id": 10,
+    "nama": "SMK Negeri 1 Pekanbaru",
+    "alamat": "Jl. Semeru No.16, Sekip, Lima Puluh, Kota Pekanbaru, Riau 28156",
+    "jenis": "SMK",
+    "kondisi": "Sedikit Buruk",
+    "jarak_km": 0.8,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 5,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.457894070191,
+     0.526452216300437
+    ]
+   },
+   "properties": {
+    "id": 11,
+    "nama": "SMA Negeri 9 Pekanbaru",
+    "alamat": "Jl. Semeru No.12, Sekip, Lima Puluh, Kota Pekanbaru, Riau 28156",
+    "jenis": "SMA",
+    "kondisi": "Baik",
+    "jarak_km": 0.5,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 4,
+    "keterangan": "Jalan nya sedikit rusak tetapi masih layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.453790747194,
+     0.526038699576921
+    ]
+   },
+   "properties": {
+    "id": 12,
+    "nama": "SMA Negeri 1 Pekanbaru",
+    "alamat": "Jl. Sultan Syarif Qasim No.159, Rintis, Lima Puluh, Kota Pekanbaru, Riau 28156",
+    "jenis": "SMA",
+    "kondisi": "Baik",
+    "jarak_km": 1.1,
+    "pedestrian": "Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 7,
+    "keterangan": "Jalan nya bagus dan layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.455481520564,
+     0.523841384623425
+    ]
+   },
+   "properties": {
+    "id": 13,
+    "nama": "SMA Handayani Pekanbaru",
+    "alamat": "Jl. Kapten Fadilah No.1, Suka Mulia, Sail, Kota Pekanbaru, Riau 28156",
+    "jenis": "SMA",
+    "kondisi": "Baik",
+    "jarak_km": 1.0,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 6,
+    "keterangan": "Jalan nya bagus dan layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.452298667516,
+     0.511046834293024
+    ]
+   },
+   "properties": {
+    "id": 14,
+    "nama": "MAN 2 Pekanbaru",
+    "alamat": "Jl. Diponegoro No.55, Cinta Raja, Pekanbaru Kota, Kota Pekanbaru, Riau 28131",
+    "jenis": "MAN",
+    "kondisi": "Baik",
+    "jarak_km": 1.7,
+    "pedestrian": "Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 11,
+    "keterangan": "Jalan nya bagus dan layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.458218330203,
+     0.502914710279235
+    ]
+   },
+   "properties": {
+    "id": 15,
+    "nama": "SMK PGRI Pekanbaru",
+    "alamat": "Jl. Brigjen Katamso No.46, Tengkerang Utara, Bukit Raya, Kota Pekanbaru, Riau 28126",
+    "jenis": "SMK",
+    "kondisi": "Buruk",
+    "jarak_km": 2.17,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 13,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.44725564506,
+     0.505056409055094
+    ]
+   },
+   "properties": {
+    "id": 16,
+    "nama": "SMK Hasanah Pekanbaru",
+    "alamat": "Jl. Cempedak No.37, Wonorejo, Marpoyan Damai, Kota Pekanbaru, Riau 28128",
+    "jenis": "SMK",
+    "kondisi": "Baik",
+    "jarak_km": 1.1,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 7,
+    "keterangan": "Jalan nya sedikit rusak tetapi masih layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.437631513938,
+     0.512072840022754
+    ]
+   },
+   "properties": {
+    "id": 17,
+    "nama": "SMK Muhammadiyah 2 Pekanbaru",
+    "alamat": "Jl. KH. Ahmad Dahlan No.90, Kp. Melayu, Sukajadi, Kota Pekanbaru, Riau 28122",
+    "jenis": "SMK",
+    "kondisi": "Sedikit Baik",
+    "jarak_km": 0.65,
+    "pedestrian": "Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 5,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.437682802395,
+     0.511778295141596
+    ]
+   },
+   "properties": {
+    "id": 18,
+    "nama": "SMA Muhammadiyah 1 Pekanbaru",
+    "alamat": "Jl. KH. Ahmad Dahlan No.90, Kp. Melayu, Sukajadi, Kota Pekanbaru, Riau 28122",
+    "jenis": "SMA",
+    "kondisi": "Baik",
+    "jarak_km": 0.55,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 4,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.438580549495,
+     0.50929625759728
+    ]
+   },
+   "properties": {
+    "id": 19,
+    "nama": "SMK Masmur Pekanbaru",
+    "alamat": "Jl. KH. Ahmad Dahlan No.96, Kp. Melayu, Sukajadi, Kota Pekanbaru, Riau 28122",
+    "jenis": "SMK",
+    "kondisi": "Sedikit Buruk",
+    "jarak_km": 1.0,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 7,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.441126742659,
+     0.500840889538178
+    ]
+   },
+   "properties": {
+    "id": 20,
+    "nama": "MAN 1 Pekanbaru",
+    "alamat": "Jl. Bandeng No.51 A, Tangkerang Tengah, Marpoyan Damai, Kota Pekanbaru, Riau 28124",
+    "jenis": "MAN",
+    "kondisi": "Sedikit Buruk",
+    "jarak_km": 1.35,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 9,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.441984353189,
+     0.502559400775639
+    ]
+   },
+   "properties": {
+    "id": 21,
+    "nama": "SMA Negeri 5 Pekanbaru",
+    "alamat": "Jl. Bawal No.43, Wonorejo, Marpoyan Damai, Kota Pekanbaru, Riau 28125",
+    "jenis": "SMA",
+    "kondisi": "Sedikit Buruk",
+    "jarak_km": 1.45,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 10,
+    "keterangan": "Jalan nya bagus dan layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.40564479728,
+     0.472688351764859
+    ]
+   },
+   "properties": {
+    "id": 22,
+    "nama": "SMK ABDURRAB",
+    "alamat": "Jl. Delima No.149, Kelurahan Tobek Godang, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+    "jenis": "SMK",
+    "kondisi": "Baik",
+    "jarak_km": 1.2,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 10,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.404678708509,
+     0.4681113087455729
+    ]
+   },
+   "properties": {
+    "id": 23,
+    "nama": "SMA An Namiroh",
+    "alamat": "Jl. Delima No.9A, Kelurahan Tobek, Gadang, Kec. Tampan, Kota Pekanbaru, Riau 28291",
+    "jenis": "SMA",
+    "kondisi": "Sedikit Buruk",
+    "jarak_km": 0.8,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 7,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.400586147444,
+     0.468121541359563
+    ]
+   },
+   "properties": {
+    "id": 24,
+    "nama": "SMK Kansai Pekanbaru",
+    "alamat": "Kelurahan Tobek Godang, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+    "jenis": "SMK",
+    "kondisi": "Buruk",
+    "jarak_km": 0.9,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 8,
+    "keterangan": "Jalan nya sedikit rusak tetapi masih layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.396735337095,
+     0.4732490261630971
+    ]
+   },
+   "properties": {
+    "id": 25,
+    "nama": "SMK Taruna Pekanbaru",
+    "alamat": "Jl. Rajawali Sakti, Kelurahan Tobek Godang, Kec. Tampan, Kota Pekanbaru, Riau 28111",
+    "jenis": "SMK",
+    "kondisi": "Sedikit Buruk",
+    "jarak_km": 1.0,
+    "pedestrian": "Ada sebagian",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 10,
+    "keterangan": "Jalan nya sedikit rusak tetapi masih layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.400988962904,
+     0.4570122956587029
+    ]
+   },
+   "properties": {
+    "id": 26,
+    "nama": "SMK Negeri 4 Pekanbaru",
+    "alamat": "Jl. Purwodadi No.Kelurahan, Sidomulyo Bar., Kec. Tampan, Kota Pekanbaru, Riau 28294",
+    "jenis": "SMK",
+    "kondisi": "Buruk",
+    "jarak_km": 1.8,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 8,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.390027522583,
+     0.4471092708071109
+    ]
+   },
+   "properties": {
+    "id": 27,
+    "nama": "SMK Muhammadiyah 3 Pekanbaru",
+    "alamat": "Jl. Cipta Karya No.15 Kel, Sialang Munggu, Kec. Tuah Madani, Kota Pekanbaru, Riau 28291",
+    "jenis": "SMK",
+    "kondisi": "Sedikit Buruk",
+    "jarak_km": 1.6,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 7,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.392288720247,
+     0.442462977814885
+    ]
+   },
+   "properties": {
+    "id": 28,
+    "nama": "SMA Negeri 15 Pekanbaru",
+    "alamat": "Jl. Cipta Karya No.Km. 04, Kelurahan Sialang Munggu, Kec. Tampan, Kota Pekanbaru, Riau 28294",
+    "jenis": "SMA",
+    "kondisi": "Sedikit Baik",
+    "jarak_km": 1.7,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 8,
+    "keterangan": "Jalan nya sedikit rusak tetapi masih layak, serta akses nya juga baik"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.38785895521,
+     0.457122401490658
+    ]
+   },
+   "properties": {
+    "id": 29,
+    "nama": "SMK Kehutanan Negeri Pekanbaru",
+    "alamat": "Jl. Suka Karya No.KM. 11 5, RW.5, Kelurahan Sialang Munggu, Kec. Tampan, Kota Pekanbaru, Riau 28299",
+    "jenis": "SMK",
+    "kondisi": "Buruk",
+    "jarak_km": 2.35,
+    "pedestrian": "Tidak Ada",
+    "transportasi": "Motor dan Mobil",
+    "waktu_menit": 11,
+    "keterangan": "Jalan menuju sekolah sering macet kendaraan, tetapi jalan bagus dan layak"
+   }
+  }
+ ]
+}

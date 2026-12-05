@@ -1,0 +1,16 @@
+{
+  "name": "sig-sekolah-pekanbaru",
+  "version": "3.0.0",
+  "description": "WebGIS Survei Aksesibilitas Sekolah Menengah Pekanbaru 2026",
+  "main": "server.js",
+  "scripts": {
+    "seed": "node --disable-warning=ExperimentalWarning db/seed.js",
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "build-data": "node db/build-data.js",
+    "batas": "node db/batas-fetch.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

@@ -1,0 +1,5 @@
+Taruh foto sekolah di folder ini (JPG/PNG/WebP). Nama berkas salah satu dari:
+  <nama-sekolah-huruf-kecil-pakai-strip>.jpg   contoh: sma-negeri-1-pekanbaru.jpg
+  <id>.jpg                                      contoh: 12.jpg
+Atau unggah lewat tombol "Unggah foto" pada panel Sekolah di peta (saat npm start berjalan).
+Bila belum ada foto, peta menampilkan ilustrasi sekolah + citra satelit lokasi.
